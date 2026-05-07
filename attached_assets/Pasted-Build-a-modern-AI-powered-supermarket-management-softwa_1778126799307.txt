@@ -1,0 +1,80 @@
+Build a modern AI-powered supermarket management software named “Misti Software” with an inbuilt AI assistant called “Misti AI”.
+
+Theme:
+- Premium dark + glassmorphism UI
+- Responsive for desktop and mobile
+- Fast loading
+- Professional supermarket ERP style
+
+Main Features:
+1. Dashboard
+   - Total Sales
+   - Total Profit
+   - Total Expense
+   - Low Stock Alerts
+   - Daily/Weekly/Monthly Analytics Charts
+
+2. Inventory / Stock Management
+   - Add/Edit/Delete Products
+   - Barcode support
+   - Product image upload
+   - Stock quantity tracking
+   - Expiry date tracking
+   - Category management
+
+3. Billing / POS System
+   - Fast supermarket billing
+   - Generate printable invoice
+   - GST support
+   - Discount system
+   - Multiple payment methods
+   - QR code payment support
+
+4. Income & Expense Manager
+   - Daily expense tracking
+   - Income reports
+   - Profit/Loss analytics
+   - Export reports in PDF
+
+5. Customer Management
+   - Customer database
+   - Loyalty points
+   - Purchase history
+
+6. Employee Management
+   - Employee login
+   - Attendance tracking
+   - Salary management
+
+7. AI Assistant “Misti AI”
+   - Floating AI chatbot UI
+   - AI should answer business questions
+   - AI should analyze sales and stock
+   - AI should suggest which products are selling fast
+   - AI should warn for low stock
+   - AI should generate smart business insights
+
+8. Reports & Analytics
+   - Beautiful charts
+   - Sales reports
+   - Stock reports
+   - Expense reports
+   - Export CSV/PDF
+
+Technical Requirements:
+- Use React + Tailwind CSS
+- Use Firebase or Supabase backend
+- Authentication system
+- Real database connection
+- Modern animations
+- Sidebar navigation
+- Professional admin panel
+
+Extra:
+- Add loading animations
+- Add notification system
+- Add search & filters
+- Add dark/light mode
+- Make it look like premium enterprise software
+
+Create complete working code with proper folder structure and modern UI.
